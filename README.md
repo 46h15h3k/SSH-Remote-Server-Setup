@@ -15,12 +15,12 @@ This project demonstrates core Linux/DevOps fundamentals around secure remote ac
 
 ```
 Local Machine                          AWS EC2 Instance
-┌─────────────────┐                    ┌──────────────────────┐
-│ server_key1      │ ── SSH (22) ──►   │ ~/.ssh/authorized_keys│
-│ server_key2      │ ── SSH (22) ──►   │  - server_key1.pub    │
-│ ~/.ssh/config    │                    │  - server_key2.pub    │
-│  (aliases)        │                    │ Fail2Ban (sshd jail) │
-└─────────────────┘                    └──────────────────────┘
+┌─────────────────┐                   ┌──────────────────────┐
+│ server_key1     │ ── SSH (22) ──►   │~/.ssh/authorized_keys│
+│ server_key2     │ ── SSH (22) ──►   │ - server_key1.pub    │
+│ ~/.ssh/config   │                   │ - server_key2.pub    │
+│  (aliases)      │                   │ Fail2Ban (sshd jail) │
+└─────────────────┘                   └──────────────────────┘
 ```
 
 ## Prerequisites
