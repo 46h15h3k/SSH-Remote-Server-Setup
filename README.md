@@ -1,5 +1,9 @@
 # AWS EC2 SSH Multi-Key Access + Fail2Ban
 
+> 📌 Project page: (https://roadmap.sh/projects/ssh-remote-server-setup)
+
+## Overview
+
 This project demonstrates core Linux/DevOps fundamentals around secure remote access:
 
 - Generating and managing multiple SSH key pairs
@@ -163,3 +167,5 @@ sudo fail2ban-client status sshd
 `AWS EC2` · `OpenSSH` · `Fail2Ban` · `Linux (Amazon Linux / Ubuntu)`
 
 ---
+
+Part of a series of hands-on DevOps/Linux projects based on the [roadmap.sh](https://roadmap.sh) DevOps curriculum.
